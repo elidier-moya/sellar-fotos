@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Salidas del script (pruebas generadas sobre fotos reales)
+*.sha256
+*.tsr
+*.ots
+*.prueba.json
+
+# Cache local del script
+.sellar_fotos_cache/
+
+# Sistema
+.DS_Store
+
+#otras carpetas
+fotos/
+old/

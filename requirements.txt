@@ -1,0 +1,5 @@
+requests
+rfc3161ng
+opentimestamps-client
+cryptography
+pyasn1
